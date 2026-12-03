@@ -1,0 +1,3 @@
+Ayron CRM para WhatsApp — pacote para Dokploy
+
+Use o Dockerfile incluído com contexto de build na raiz. O container constrói a aplicação e publica o site via Nginx na porta 80. Veja README-DOKPLOY.md para as etapas. Nenhuma variável de ambiente é necessária.
